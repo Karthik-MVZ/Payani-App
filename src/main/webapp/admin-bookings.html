@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Bookings - Payani</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="admin">
+<header class="topbar">
+    <h1>Payani Admin Panel</h1>
+    <div class="topbar-right">
+        <a class="admin-link" href="dashboard">User Dashboard</a>
+        <form method="post" action="logout">
+            <button type="submit" class="secondary">Logout</button>
+        </form>
+    </div>
+</header>
+
+<main class="admin-main">
+    <section class="card history-card">
+        <h2>All Bookings</h2>
+        <div id="successMessage" class="alert success hidden"></div>
+        <div id="bookingEmpty" class="empty hidden">No bookings available.</div>
+        <table id="adminBookingsTable" class="hidden">
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>User</th>
+                <th>Route</th>
+                <th>Cab</th>
+                <th>Fare</th>
+                <th>Trip Time</th>
+                <th>Driver</th>
+                <th>Status</th>
+                <th>Update</th>
+            </tr>
+            </thead>
+            <tbody id="adminBookingsBody"></tbody>
+        </table>
+    </section>
+</main>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

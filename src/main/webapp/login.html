@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payani Login</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="login">
+<div class="auth-shell">
+    <div class="card auth-card">
+        <h1>Payani</h1>
+        <p class="subtitle">Login to continue booking your rides</p>
+
+        <div id="successMessage" class="alert success hidden"></div>
+        <div id="errorMessage" class="alert error hidden"></div>
+
+        <form method="post" action="login" class="form" id="loginForm">
+            <label for="email">Email</label>
+            <input id="email" type="email" name="email" placeholder="Enter email" required>
+
+            <label for="password">Password</label>
+            <input id="password" type="password" name="password" placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+        </form>
+
+        <p class="footnote">New user? <a href="register.html">Create account</a></p>
+        <p class="demo-note">User Demo: <code>karthik@payani.com / Karthi123</code></p>
+        <p class="demo-note">Admin Demo: <code>admin@payani.com / Admin@123</code></p>
+    </div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

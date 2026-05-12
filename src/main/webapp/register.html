@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payani Register</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="register">
+<div class="auth-shell">
+    <div class="card auth-card">
+        <h1>Create Account</h1>
+        <p class="subtitle">Register and start booking taxis</p>
+
+        <div id="errorMessage" class="alert error hidden"></div>
+
+        <form method="post" action="register" class="form" id="registerForm">
+            <label for="fullName">Full Name</label>
+            <input id="fullName" type="text" name="fullName" placeholder="Enter full name" required>
+
+            <label for="registerEmail">Email</label>
+            <input id="registerEmail" type="email" name="email" placeholder="Enter email" required>
+
+            <label for="phone">Phone Number</label>
+            <input id="phone" type="text" name="phone" maxlength="10" placeholder="10-digit mobile number" required>
+
+            <label for="registerPassword">Password</label>
+            <input id="registerPassword" type="password" name="password" placeholder="Create password" required>
+
+            <label for="confirmPassword">Confirm Password</label>
+            <input id="confirmPassword" type="password" name="confirmPassword" placeholder="Confirm password" required>
+
+            <button type="submit">Register</button>
+        </form>
+
+        <p class="footnote">Already have account? <a href="login.html">Login</a></p>
+    </div>
+</div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

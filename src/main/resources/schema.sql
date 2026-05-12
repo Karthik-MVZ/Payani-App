@@ -1,0 +1,31 @@
+CREATE TABLE IF NOT EXISTS users (
+    id BIGSERIAL PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    email VARCHAR(120) NOT NULL UNIQUE,
+    phone VARCHAR(20) NOT NULL,
+    password VARCHAR(120) NOT NULL,
+    role VARCHAR(20) NOT NULL DEFAULT 'USER',
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS drivers (
+    id BIGSERIAL PRIMARY KEY,
+    driver_name VARCHAR(100) NOT NULL,
+    phone VARCHAR(20) NOT NULL,
+    cab_type VARCHAR(30) NOT NULL,
+    is_active BOOLEAN DEFAULT TRUE
+);
+
+CREATE TABLE IF NOT EXISTS bookings (
+    booking_id VARCHAR(20) PRIMARY KEY,
+    user_email VARCHAR(120) NOT NULL,
+    pickup VARCHAR(120) NOT NULL,
+    drop_point VARCHAR(120) NOT NULL,
+    cab_type VARCHAR(30) NOT NULL,
+    distance_km DECIMAL(10,2) NOT NULL,
+    fare_amount DECIMAL(10,2) NOT NULL,
+    trip_time TIMESTAMP NOT NULL,
+    status VARCHAR(20) NOT NULL,
+    driver_name VARCHAR(100),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

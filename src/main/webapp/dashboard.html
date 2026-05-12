@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payani Dashboard</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="dashboard">
+<header class="topbar">
+    <h1>Payani Taxi Booking</h1>
+    <div class="topbar-right">
+        <span>Welcome, <strong id="welcomeName">User</strong></span>
+        <form method="post" action="logout">
+            <button type="submit" class="secondary">Logout</button>
+        </form>
+    </div>
+</header>
+
+<main class="dashboard">
+    <section class="card booking-card">
+        <h2>Book a Ride</h2>
+
+        <div id="successMessage" class="alert success hidden"></div>
+        <div id="errorMessage" class="alert error hidden"></div>
+
+        <form class="form" id="bookingForm">
+            <label for="pickup">Pickup</label>
+            <input id="pickup" type="text" name="pickup" placeholder="Enter pickup location" required>
+
+            <label for="dropPoint">Drop</label>
+            <input id="dropPoint" type="text" name="dropPoint" placeholder="Enter drop location" required>
+
+            <label for="cabType">Cab Type</label>
+            <select id="cabType" name="cabType" required>
+                <option value="">Select cab type</option>
+                <option value="Mini">Mini</option>
+                <option value="Sedan">Sedan</option>
+                <option value="SUV">SUV</option>
+            </select>
+
+            <label for="distanceKm">Distance (KM)</label>
+            <input id="distanceKm" type="number" name="distanceKm" min="0.1" step="0.1" placeholder="Enter distance" required>
+
+            <label for="tripTime">Trip Time</label>
+            <input id="tripTime" type="datetime-local" name="tripTime" required>
+
+            <button type="submit">Book Now</button>
+        </form>
+    </section>
+
+    <section class="card history-card">
+        <h2>My Bookings</h2>
+        <div id="bookingEmpty" class="empty hidden">No bookings yet. Make your first booking now.</div>
+        <table id="bookingsTable" class="hidden">
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Route</th>
+                <th>Cab</th>
+                <th>Distance</th>
+                <th>Fare</th>
+                <th>Driver</th>
+                <th>Time</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+            </thead>
+            <tbody id="bookingsBody"></tbody>
+        </table>
+    </section>
+</main>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
